@@ -1,0 +1,12 @@
+{
+  "name": "4T",
+  "version": "0.1.0",
+  "description": "4-channel NTC thermistor temperature subdevice library for an HDL-Buspro-style RS485 bus. WARNING: wire frame format AND default NTC circuit constants are placeholders -- see README.",
+  "keywords": ["temperature", "ntc", "thermistor", "rs485", "hdl", "buspro", "stm32", "home-automation"],
+  "frameworks": "arduino",
+  "platforms": ["ststm32", "atmelavr", "*"],
+  "headers": "Temp4T.h",
+  "dependencies": {
+    "BusproCore": "^0.1.0"
+  }
+}
